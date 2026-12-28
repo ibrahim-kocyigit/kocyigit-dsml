@@ -1,17 +1,38 @@
 # Kocyigit-DSML 🤖
 
-### A structured, end-to-end learning repository for Data Science and Machine Learning - from mathematical foundations to production deployment.
+### A structured study repository for Data Science and Machine Learning - from mathematical foundations to MLOps concepts.
 
-This repository is the result of a year-long, self-directed curriculum consolidating curated Data Science and Machine Learning resources into a single, structured knowledge base. It is organized into **five pillars** that cover the full spectrum - from the math that powers the algorithms to deploying and monitoring models in production.
+This repository is the result of a year-long, self-directed curriculum consolidating curated Data Science and Machine Learning resources into a single, structured knowledge base. It is organized into **five pillars** that cover the full spectrum - from the math that powers the algorithms to the basics of deploying and monitoring models.
 
 The repository contains detailed lecture notes, Jupyter Notebooks, from-scratch Python implementations of core algorithms, hands-on labs, and reusable project templates.
+
+## Why This Repository Exists
+
+1. **Study notes for anyone who wants to learn.** The notes start from high school math and build up to statistical modeling and machine learning.
+2. **Proof of what I know under the hood.** I learned the math so that I could understand what happens inside the statistical models I use. I then wrote classical machine learning models from scratch, using only NumPy.
+
+Today I build my portfolio project with Claude Code. The knowledge in this repository is what lets me question, check, and defend every line of that code.
+
+**Where to look first:**
+
+| To see | Go to |
+| :--- | :--- |
+| The math behind the models | [Linear Algebra](./01_math/02_linear_algebra_for_ml_and_ds/), [Calculus](./01_math/03_calculus_for_ml_and_ds/), [Probability & Statistics](./01_math/04_probability_and_statistics_for_ml_and_ds/) |
+| Statistical models and how to interpret them | [Fitting Statistical Models to Data](./03_specializations/01_fitting_statistical_models_to_data_with_python/) |
+| Regression models from scratch | [Linear and logistic regression](./03_specializations/02_machine_learning_with_python/02_linear_and_logistic_regression/) |
+| Trees, ensembles, SVM, KNN, and Naive Bayes from scratch | [Non-linear and ensemble models](./03_specializations/02_machine_learning_with_python/03_non-linear_and_ensemble_models/) |
+| K-means, DBSCAN, and PCA from scratch | [Unsupervised learning](./03_specializations/02_machine_learning_with_python/04_building_unsupervised_learning_models/) |
+
+The from-scratch files end in `_implementation.py`.
+
+## The Five Pillars
 
 | Pillar | What It Covers |
 | :--- | :--- |
 | **[Math](./01_math/)** | High School Math, Linear Algebra, Calculus, Probability & Statistics - the mathematical foundations of DS and ML. |
 | **[Toolkit](./02_toolkit/)** | Python for Data Science, NumPy, Pandas, Matplotlib, Seaborn - the hands-on libraries for data work. |
 | **[Specializations](./03_specializations/)** | Statistical Modeling, Machine Learning (classical) - from inference to prediction. |
-| **[MLOps](./04_mlops/)** | Model persistence, FastAPI, Docker, cloud deployment, Streamlit dashboards, monitoring, and architecture - targeted at freelance data science projects. |
+| **[MLOps](./04_mlops/)** | Study notes and worked examples on model persistence, FastAPI, Docker, cloud deployment, Streamlit dashboards, and monitoring concepts. |
 | **[Methodology](./05_methodology/)** | A 10-stage project lifecycle framework based on the Foundational Methodology for Data Science by **John B. Rollins**. |
 
 ## Table of Contents
@@ -32,7 +53,6 @@ The repository contains detailed lecture notes, Jupyter Notebooks, from-scratch 
 ### 3. Specializations
 1. [Fitting Statistical Models to Data with Python](./03_specializations/01_fitting_statistical_models_to_data_with_python/)
 2. [Machine Learning with Python](./03_specializations/02_machine_learning_with_python/)
-3. Deep Learning Specialization *(Scheduled for Q3 2026)*
 
 ### 4. MLOps
 1. [Model Persistence](./04_mlops/01_model_persistence/) 
@@ -58,20 +78,21 @@ The repository contains detailed lecture notes, Jupyter Notebooks, from-scratch 
 
 - 📐 **From-scratch implementations** of core ML algorithms (AdaBoost, PCA, KNN, Naive Bayes, and more) in pure NumPy - theory notes paired with code.
 - 🧪 **Hands-on ML labs** using scikit-learn and other industry libraries to explore real-world implementations of models including Logistic Regression, Decision Trees, SVMs, KNN, Random Forests, XGBoost, and clustering algorithms.
-- 🚀 **Full MLOps pipeline**: a single Iris classification model carried from a Jupyter Notebook through a FastAPI service, Docker container, cloud deployment (Railway + GitHub Actions CI/CD), Streamlit dashboard, and monitoring setup.
-- 📘 **10-stage project methodology** with reusable templates, checklists, and decision frameworks for freelance data science work.
-- 📄 **Cheat sheets** included — quick-reference PDFs for key concepts for each pillar.
+- 🚀 **MLOps walkthrough**: one Iris model followed through persistence, a FastAPI example, Docker, and a Streamlit dashboard, with notes on cloud deployment and monitoring.
+- 📘 **10-stage project methodology**: study notes with templates, checklists, and decision frameworks for each stage.
+- 📄 **Cheat sheets** included — quick-reference PDFs for the Math topics and Machine Learning.
 
-## Getting Started
+## Running the Notebooks
+
+The notes and notebooks can be read directly on GitHub. This is a study source, not an installable project, so it does not maintain a pinned environment. To run a notebook yourself, install the libraries it imports:
 
 ```bash
-# Clone the repository
 git clone https://github.com/ibrahim-kocyigit/kocyigit-dsml.git
 cd kocyigit-dsml
-
-# Install dependencies with uv
-uv sync
+pip install jupyter numpy pandas matplotlib seaborn scikit-learn statsmodels
 ```
+
+These libraries cover most notebooks. A few labs need extra packages, which are listed in their import cells.
 
 ## License
 

@@ -21,7 +21,7 @@ This keeps the repository **complete** — a data scientist who finishes this pi
 
 ## The Iris Pipeline: A Single Thread Through Every Section
 
-Rather than building disconnected examples, this entire pillar follows a **single model** through the full MLOps lifecycle: an Iris classification Pipeline (StandardScaler + RandomForestClassifier) trained in Section 01 and carried all the way to a deployed, monitored, dashboard-equipped product in Section 06.
+Rather than building disconnected examples, this entire pillar follows a **single model** as a learning example: an Iris classification Pipeline (StandardScaler + RandomForestClassifier) trained in Section 01 and reused in the API, Docker, and dashboard examples. Cloud deployment is a walkthrough, and monitoring is covered as concepts and code snippets; there is no live service behind this pillar.
 
 ```
 Train and save the model     → 01_model_persistence
@@ -44,7 +44,7 @@ Build a FastAPI application that serves predictions from the saved Pipeline. Def
 Package the API into a Docker container so it runs identically on any machine. Write a production Dockerfile, set up Docker Compose, and learn layer caching and image optimization.
 
 ### [04 — Cloud Deployment](./04_cloud_deployment/)
-Deploy the containerized API to the internet using a PaaS platform (Railway). Automate testing and deployment with GitHub Actions CI/CD. Compare deployment options across platforms.
+Deploy the containerized API to the internet using a PaaS platform (Railway). Automate build checks with GitHub Actions, and see how deployment can be automated. Compare deployment options across platforms.
 
 ### [05 — Interactive Dashboards](./05_interactive_dashboards/)
 Build a Streamlit dashboard with sliders, live predictions, confidence charts, and feature context visualizations. Turn the model into something non-technical stakeholders can interact with directly.
