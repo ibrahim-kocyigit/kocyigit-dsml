@@ -16,7 +16,7 @@ This stage is Exploratory Data Analysis (EDA) — the systematic process of exam
 
 The answers directly inform what you'll do in [Stage 6: Data Preparation](./06_data_preparation.md) — you can't decide how to handle missing values until you know where they are and why. You can't decide whether to scale features until you see their ranges.
 
-> 💡 **Freelancer's note:** This is often the most valuable stage for the client. A well-crafted EDA summary — with clear charts and plain-language insights — can be a standalone deliverable. Even if the modeling stage hasn't started, the client already sees value.
+> 💡 **Practical note:** This is often the most valuable stage for the client. A well-crafted EDA summary — with clear charts and plain-language insights — can be a standalone deliverable. Even if the modeling stage hasn't started, the client already sees value.
 
 ---
 
@@ -232,7 +232,7 @@ Consolidate everything from Steps 1–5 into a structured summary. This becomes 
   churned customers have a median tenure of 4 months vs. 18 months for retained."
 ```
 
-> 💡 **Freelancer's tip:** Share this summary with the client — even before modeling begins. A clear *"Here's what your data tells us"* builds trust and demonstrates progress. The client doesn't need to wait for a model to get value.
+> 💡 **Practical tip:** Share this summary with the client — even before modeling begins. A clear *"Here's what your data tells us"* builds trust and demonstrates progress. The client doesn't need to wait for a model to get value.
 
 ---
 

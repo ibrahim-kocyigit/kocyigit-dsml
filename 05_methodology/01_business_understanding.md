@@ -9,7 +9,7 @@ _"Every project starts with business understanding. The business sponsors who ne
 
 Everything in this stage is expressed in **business language** — no algorithms, no metrics, no technical jargon. The goal is to leave this stage with a crystal-clear understanding of what the client needs, why they need it, and how they will measure success. The translation into an analytical problem happens in [Stage 2: Analytic Approach](./02_analytic_approach.md).
 
-> 💡 **Freelancer's note:** This is the stage where projects are won or lost. A poorly understood business problem leads to a technically correct but useless solution. Invest time here.
+> 💡 **Practical note:** This is the stage where projects are won or lost. A poorly understood business problem leads to a technically correct but useless solution. Invest time here.
 
 ---
 

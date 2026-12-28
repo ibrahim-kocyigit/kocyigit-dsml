@@ -10,7 +10,7 @@ The model passed evaluation in [Stage 8](./08_evaluation.md) and the stakeholder
 
 Rollins' quote is key: deployment can be *"as simple as generating a report"* or *"as involved as embedding the model in a complex workflow."* The delivery format was defined in [Stage 1: Solution Requirements](./01_business_understanding.md). This stage is about executing that plan.
 
-> 💡 **Freelancer's note:** As a freelance data scientist, "deployment" is not always a production API on Kubernetes. It might be a Jupyter Notebook export, a scheduled script, a Streamlit app on a free tier, or a CSV emailed every Monday. Match the delivery to the client's actual needs and technical maturity. The [MLOps pillar](../04_mlops/) covers the full spectrum.
+> 💡 **Practical note:** In data science, "deployment" is not always a production API on Kubernetes. It might be a Jupyter Notebook export, a scheduled script, a Streamlit app on a free tier, or a CSV emailed every Monday. Match the delivery to the client's actual needs and technical maturity. The [MLOps pillar](../04_mlops/) covers the full spectrum.
 
 ---
 

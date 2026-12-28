@@ -10,7 +10,7 @@ In [Stage 2](./02_analytic_approach.md), you defined *what type of problem* you'
 
 This stage produces a **data shopping list**: the specific fields, sources, formats, and timeframes required to build the features and target variable for your model. It's the blueprint that makes [Stage 4: Data Collection](./04_data_collection.md) targeted and efficient instead of a wild goose chase.
 
-> 💡 **Freelancer's note:** This stage is especially important when working with clients. They often say *"We have lots of data."* Your job is to translate that into *"I need these specific fields, from these specific sources, covering this specific time period."* The more precise you are now, the less back-and-forth later.
+> 💡 **Practical note:** This stage is especially important when working with clients. They often say *"We have lots of data."* Your job is to translate that into *"I need these specific fields, from these specific sources, covering this specific time period."* The more precise you are now, the less back-and-forth later.
 
 ---
 
@@ -65,7 +65,7 @@ List every internal and external source where the required data might live.
 | [Example: `client_export.xlsx`] | Client-provided | Manual export from client's internal tool | [Client PM] | [Email delivery] |
 ```
 
-> 💡 For freelance projects, the most common scenario is: the client gives you a CSV or Excel export. Still document it here — it forces you to confirm the source, the freshness, and who to ask when you have questions.
+> 💡 For small projects, the most common scenario is: the client gives you a CSV or Excel export. Still document it here — it forces you to confirm the source, the freshness, and who to ask when you have questions.
 
 ---
 
@@ -130,7 +130,7 @@ Define the technical shape of the data you need.
 
 ## Step 5: Data Privacy & Ethical Considerations
 
-Identify sensitive data and document how it will be handled. This is non-negotiable — even for small freelance projects.
+Identify sensitive data and document how it will be handled. This is non-negotiable — even for small projects.
 
 **Actions:**
 - Flag any Personally Identifiable Information (PII) in the required fields.
@@ -156,7 +156,7 @@ Identify sensitive data and document how it will be handled. This is non-negotia
   Example: "Client authorized use of this data for this project via email on [date]."
 ```
 
-> ⚠️ **Freelancer's note:** Always get written confirmation (even an email) that you're authorized to use the data. This protects both you and the client.
+> ⚠️ **Practical note:** Always get written confirmation (even an email) that you're authorized to use the data. This protects both you and the client.
 
 ---
 

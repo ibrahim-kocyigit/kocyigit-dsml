@@ -12,7 +12,7 @@ Stage 6 delivered `train_df` and `test_df` — complete DataFrames with features
 
 The output of this stage is a single **champion model** — a complete Pipeline (preprocessing + algorithm), trained, tuned, and ready for final evaluation on the holdout test set in [Stage 8](./08_evaluation.md).
 
-> 💡 **Freelancer's note:** Resist the urge to jump straight to XGBoost. The baseline model is not a formality — it's your anchor. If a Logistic Regression gets 0.82 AUC and a tuned XGBoost gets 0.84, the simpler model may be the better business decision — cheaper to deploy, easier to explain, and less likely to overfit.
+> 💡 **Practical note:** Resist the urge to jump straight to XGBoost. The baseline model is not a formality — it's your anchor. If a Logistic Regression gets 0.82 AUC and a tuned XGBoost gets 0.84, the simpler model may be the better business decision — cheaper to deploy, easier to explain, and less likely to overfit.
 
 ---
 
@@ -372,7 +372,7 @@ Compare all results — baseline, default candidates, and tuned Pipelines — an
 | Interpretability requirement | Client needs to understand *why* | Black-box score is acceptable |
 | Deployment complexity | API with low latency needed | Batch predictions, latency doesn't matter |
 | Data size | Small dataset (risk of overfitting) | Large dataset (complex model can generalize) |
-| Maintenance | Freelancer won't maintain it long-term | Ongoing contract with monitoring |
+| Maintenance | Nobody will maintain it long-term | Ongoing maintenance with monitoring |
 
 ```markdown
 ## Champion Model Selection

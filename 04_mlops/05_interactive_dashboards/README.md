@@ -6,7 +6,7 @@ APIs are powerful, but they are invisible. A non-technical client can't open a t
 
 That's what **interactive dashboards** give you: a visual, clickable front-end that turns your ML model into something anyone can understand and interact with, without writing a single line of code on their end.
 
-## Why Dashboards Matter for Freelancers
+## Why Dashboards Matter in Practice
 
 | **Scenario** | **API Only** | **API + Dashboard** |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ A dashboard is often the difference between *"Nice model"* and *"This is exactly
 
 ## Why Streamlit?
 
-There are several Python dashboard frameworks. For ML prototyping and freelance delivery, **Streamlit** is the standard:
+There are several Python dashboard frameworks. For ML prototyping and small projects, **Streamlit** is the standard:
 
 | **Feature** | **Streamlit** | **Dash (Plotly)** | **Gradio** |
 | :---- | :---- | :---- | :---- |

@@ -8,7 +8,7 @@ MLOps is a **massive field** — and increasingly a **profession of its own**. I
 
 This pillar does **not** attempt to cover all of that. This repository is a **Data Science** learning resource, and its focus must stay there.
 
-Instead, this pillar covers **freelance-level MLOps knowledge** — the practical minimum a data scientist needs to take a trained model from a notebook and deliver it as a working product to a client. You won't learn how to manage a fleet of GPU clusters, but you *will* learn how to:
+Instead, this pillar covers **the MLOps basics a data scientist should understand** — the practical minimum for taking a trained model from a notebook to a working product. You won't learn how to manage a fleet of GPU clusters, but you *will* learn how to:
 
 - Save a model and load it in a different environment
 - Wrap it in an API that anyone can call

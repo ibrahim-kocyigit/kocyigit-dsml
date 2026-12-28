@@ -19,7 +19,7 @@ A machine learning model is a snapshot of the world at training time. It capture
 
 ## The Monitoring Mindset
 
-As a freelancer, you won't always build full monitoring pipelines. But you should always think about these three questions:
+On small projects, you won't always build full monitoring pipelines. But you should always think about these three questions:
 
 1. **Can I tell if the model is working?** → Logging and health checks.
 2. **Can I tell if the model is getting worse?** → Drift detection and performance tracking.

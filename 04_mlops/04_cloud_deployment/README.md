@@ -8,20 +8,20 @@ This section bridges the gap between *"it runs on my laptop"* and *"anyone can s
 
 ## The Deployment Landscape
 
-There are dozens of cloud platforms and deployment strategies. As a freelance data scientist, you don't need to master all of them. You need to understand the **categories** so you can pick the right one for your project.
+There are dozens of cloud platforms and deployment strategies. As a data scientist, you don't need to master all of them. You need to understand the **categories** so you can pick the right one for your project.
 
 ### Deployment Categories
 
 | **Category** | **What You Manage** | **Examples** | **Best For** |
 | :--- | :--- | :--- | :--- |
-| **PaaS** (Platform as a Service) | Just your code | Railway, Render, Fly.io, Heroku | Small-to-medium APIs, freelance projects, quick deploys |
+| **PaaS** (Platform as a Service) | Just your code | Railway, Render, Fly.io, Heroku | Small-to-medium APIs, small projects, quick deploys |
 | **CaaS** (Container as a Service) | Your container | Google Cloud Run, AWS App Runner, Azure Container Apps | Docker-based apps, auto-scaling, pay-per-request | 
 | **IaaS** (Infrastructure as a Service) | The entire server | AWS EC2, Google Compute Engine, Azure VMs | Full control, complex architectures, GPU workloads |
 | **Serverless** | Individual functions | AWS Lambda, Google Cloud Functions | Lightweight, event-driven, infrequent traffic |
 
-### The Freelancer's Sweet Spot
+### The Sweet Spot for Small Projects
 
-For most freelance ML projects, **PaaS** and **CaaS** are the right choice. They let you deploy quickly without managing servers, SSL certificates, or networking.
+For most small ML projects, **PaaS** and **CaaS** are the right choice. They let you deploy quickly without managing servers, SSL certificates, or networking.
 
 ```
 Your Docker image
