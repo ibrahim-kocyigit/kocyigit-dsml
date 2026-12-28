@@ -44,7 +44,7 @@ Build a FastAPI application that serves predictions from the saved Pipeline. Def
 Package the API into a Docker container so it runs identically on any machine. Write a production Dockerfile, set up Docker Compose, and learn layer caching and image optimization.
 
 ### [04 — Cloud Deployment](./04_cloud_deployment/)
-Deploy the containerized API to the internet using a PaaS platform (Railway). Automate testing and deployment with GitHub Actions CI/CD. Compare deployment options across platforms.
+Deploy the containerized API to the internet using a PaaS platform (Railway). Automate build checks with GitHub Actions, and see how deployment can be automated. Compare deployment options across platforms.
 
 ### [05 — Interactive Dashboards](./05_interactive_dashboards/)
 Build a Streamlit dashboard with sliders, live predictions, confidence charts, and feature context visualizations. Turn the model into something non-technical stakeholders can interact with directly.

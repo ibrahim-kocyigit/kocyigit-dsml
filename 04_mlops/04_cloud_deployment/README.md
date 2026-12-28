@@ -44,4 +44,4 @@ Manually deploying every time you update the model or fix a bug is tedious and e
 
 1. **[Deployment Options Overview](./01_deployment_options_overview.ipynb):** A practical comparison of cloud platforms and deployment strategies. How to choose the right one for a given project and budget.
 2. **[Deploying to a Cloud Platform](./02_deploying_to_a_cloud_platform.ipynb):** A step-by-step walkthrough of deploying our Dockerized Iris API to **Railway**, a PaaS that's fast, free-tier friendy, and requires no cloud provider expertise.
-3. **[CI/CD Basics with GitHub Actions](./03_ci_cd_basics_with_github_actions.ipynb):** Writing a GitHub Actions workflow that automatically tests and deploys your API whenever your push to `main`.
+3. **[CI/CD Basics with GitHub Actions](./03_ci_cd_basics_with_github_actions.ipynb):** Writing a GitHub Actions workflow that checks that the API image builds, and how to add automated tests and deployment.
