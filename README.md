@@ -1,8 +1,8 @@
 # Kocyigit-DSML 🤖
 
-### A structured, end-to-end learning repository for Data Science and Machine Learning - from mathematical foundations to production deployment.
+### A structured study repository for Data Science and Machine Learning - from mathematical foundations to MLOps concepts.
 
-This repository is the result of a year-long, self-directed curriculum consolidating curated Data Science and Machine Learning resources into a single, structured knowledge base. It is organized into **five pillars** that cover the full spectrum - from the math that powers the algorithms to deploying and monitoring models in production.
+This repository is the result of a year-long, self-directed curriculum consolidating curated Data Science and Machine Learning resources into a single, structured knowledge base. It is organized into **five pillars** that cover the full spectrum - from the math that powers the algorithms to the basics of deploying and monitoring models.
 
 The repository contains detailed lecture notes, Jupyter Notebooks, from-scratch Python implementations of core algorithms, hands-on labs, and reusable project templates.
 
@@ -11,7 +11,7 @@ The repository contains detailed lecture notes, Jupyter Notebooks, from-scratch 
 | **[Math](./01_math/)** | High School Math, Linear Algebra, Calculus, Probability & Statistics - the mathematical foundations of DS and ML. |
 | **[Toolkit](./02_toolkit/)** | Python for Data Science, NumPy, Pandas, Matplotlib, Seaborn - the hands-on libraries for data work. |
 | **[Specializations](./03_specializations/)** | Statistical Modeling, Machine Learning (classical) - from inference to prediction. |
-| **[MLOps](./04_mlops/)** | Model persistence, FastAPI, Docker, cloud deployment, Streamlit dashboards, monitoring, and architecture - targeted at freelance data science projects. |
+| **[MLOps](./04_mlops/)** | Study notes and worked examples on model persistence, FastAPI, Docker, cloud deployment, Streamlit dashboards, and monitoring concepts. |
 | **[Methodology](./05_methodology/)** | A 10-stage project lifecycle framework based on the Foundational Methodology for Data Science by **John B. Rollins**. |
 
 ## Table of Contents
@@ -32,7 +32,6 @@ The repository contains detailed lecture notes, Jupyter Notebooks, from-scratch 
 ### 3. Specializations
 1. [Fitting Statistical Models to Data with Python](./03_specializations/01_fitting_statistical_models_to_data_with_python/)
 2. [Machine Learning with Python](./03_specializations/02_machine_learning_with_python/)
-3. Deep Learning Specialization *(Scheduled for Q3 2026)*
 
 ### 4. MLOps
 1. [Model Persistence](./04_mlops/01_model_persistence/) 
@@ -58,11 +57,11 @@ The repository contains detailed lecture notes, Jupyter Notebooks, from-scratch 
 
 - 📐 **From-scratch implementations** of core ML algorithms (AdaBoost, PCA, KNN, Naive Bayes, and more) in pure NumPy - theory notes paired with code.
 - 🧪 **Hands-on ML labs** using scikit-learn and other industry libraries to explore real-world implementations of models including Logistic Regression, Decision Trees, SVMs, KNN, Random Forests, XGBoost, and clustering algorithms.
-- 🚀 **Full MLOps pipeline**: a single Iris classification model carried from a Jupyter Notebook through a FastAPI service, Docker container, cloud deployment (Railway + GitHub Actions CI/CD), Streamlit dashboard, and monitoring setup.
-- 📘 **10-stage project methodology** with reusable templates, checklists, and decision frameworks for freelance data science work.
+- 🚀 **MLOps walkthrough**: one Iris model followed through persistence, a FastAPI example, Docker, and a Streamlit dashboard, with notes on cloud deployment and monitoring.
+- 📘 **10-stage project methodology**: study notes with templates, checklists, and decision frameworks for each stage.
 - 📄 **Cheat sheets** included — quick-reference PDFs for key concepts for each pillar.
 
-## Getting Started
+## Running the Notebooks
 
 ```bash
 # Clone the repository

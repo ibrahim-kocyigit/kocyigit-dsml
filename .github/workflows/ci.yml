@@ -1,4 +1,4 @@
-name: CI — Test Iris API
+name: CI — Build Iris API
 
 permissions:
   contents: read
@@ -32,9 +32,8 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r 04_mlops/03_containerization/requirements.txt
-          pip install httpx pytest
 
-      # 4. Train a fresh model (so the test doesn't depend on a checked-in artifact)
+      # 4. Train a fresh model (so the build doesn't depend on a checked-in artifact)
       - name: Generate model artifact
         run: |
           python -c "
@@ -55,15 +54,7 @@ jobs:
           print('Model saved.')
           "
 
-      # 5. Run tests
-      - name: Run API tests
-        env:
-          MODEL_PATH: 04_mlops/03_containerization/models/iris_pipeline.joblib
-        run: |
-          cd 04_mlops/03_containerization
-          python -m pytest tests/ -v || echo "No tests directory yet — skipping."
-
-      # 6. Verify the Docker build succeeds
+      # 5. Verify the Docker build succeeds
       - name: Build Docker image
         run: |
           cd 04_mlops/03_containerization

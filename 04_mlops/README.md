@@ -21,7 +21,7 @@ This keeps the repository **complete** — a data scientist who finishes this pi
 
 ## The Iris Pipeline: A Single Thread Through Every Section
 
-Rather than building disconnected examples, this entire pillar follows a **single model** through the full MLOps lifecycle: an Iris classification Pipeline (StandardScaler + RandomForestClassifier) trained in Section 01 and carried all the way to a deployed, monitored, dashboard-equipped product in Section 06.
+Rather than building disconnected examples, this entire pillar follows a **single model** as a learning example: an Iris classification Pipeline (StandardScaler + RandomForestClassifier) trained in Section 01 and reused in the API, Docker, and dashboard examples. Cloud deployment is a walkthrough, and monitoring is covered as concepts and code snippets; there is no live service behind this pillar.
 
 ```
 Train and save the model     → 01_model_persistence
