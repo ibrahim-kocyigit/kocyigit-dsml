@@ -10,7 +10,7 @@ In [Stage 7](./07_modeling.md), you selected a champion model based on cross-val
 
 This stage produces the **final, unbiased performance estimate** by evaluating the champion model on the holdout test set — data it has never seen. The results are then translated into business terms and used to make a **go/no-go decision** for deployment.
 
-> 💡 **Freelancer's note:** This is the stage where you earn or lose the client's trust. A clear evaluation report — with honest metrics, visual diagnostics, and a plain-language business impact statement — shows professionalism. Don't hide poor performance; explain what it means and what the options are.
+> 💡 **Practical note:** This is the stage where you earn or lose the client's trust. A clear evaluation report — with honest metrics, visual diagnostics, and a plain-language business impact statement — shows professionalism. Don't hide poor performance; explain what it means and what the options are.
 
 ---
 
@@ -158,7 +158,7 @@ Translate the technical metrics into **business language** that the client can a
   Cost: $500/month in lost revenue. The asymmetry justifies optimizing for Recall."
 ```
 
-> 💡 **Freelancer's tip:** This section is what the client remembers. They won't remember "AUC = 0.84." They will remember "The model catches 4 out of 5 churning customers before they leave, saving an estimated $59k/month."
+> 💡 **Practical tip:** This section is what the client remembers. They won't remember "AUC = 0.84." They will remember "The model catches 4 out of 5 churning customers before they leave, saving an estimated $59k/month."
 
 ---
 

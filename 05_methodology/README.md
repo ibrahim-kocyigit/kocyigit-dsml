@@ -4,7 +4,7 @@ A successful data science project is more than just code — it's a disciplined 
 
 The framework adopted here is the [Foundational Methodology for Data Science](./references/IBMOpenSource_FoundationalMethologyforDataScience.PDF) by **John B. Rollins**. It is a 10-stage lifecycle that covers a project from inception to feedback, emphasizing clear communication, iterative development, and alignment with business goals.
 
-Each stage is documented in its own file within this folder. These files serve as both an **explanation of the process** and as **practical, reusable guides** that can be followed step-by-step for any new freelance project — whether it's a classification problem, a regression task, a clustering analysis, or a one-time exploratory report.
+Each stage is documented in its own file within this folder. These files serve as both an **explanation of the process** and as **practical, reusable guides** that can be followed step-by-step for any data science project — whether it's a classification problem, a regression task, a clustering analysis, or a one-time exploratory report.
 
 ## How to Use This Pillar
 

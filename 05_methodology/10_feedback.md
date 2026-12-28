@@ -10,7 +10,7 @@ A deployed model is not a finished product — it's a **living system**. The wor
 
 For some projects, this stage is brief — a one-time report doesn't need monitoring. For recurring predictions (APIs, batch pipelines, dashboards), this stage defines the ongoing maintenance contract between you and the client.
 
-> 💡 **Freelancer's note:** The scope of this stage should be agreed upon in [Stage 1](./01_business_understanding.md). Is this a one-time project (deliver and done)? Or an ongoing engagement (deliver, monitor, retrain)? This distinction affects pricing, contract terms, and your time commitment.
+> 💡 **Practical note:** The scope of this stage should be agreed upon in [Stage 1](./01_business_understanding.md). Is this a one-time project (deliver and done)? Or an ongoing project (deliver, monitor, retrain)? This distinction affects the scope of the work and your time commitment.
 
 ---
 
@@ -34,7 +34,7 @@ Not every project needs a full monitoring pipeline. Match the feedback approach 
   Example: "3 months post-deployment, with monthly performance reviews."
   Example: "One-time delivery — feedback collected via a single follow-up meeting."
 * **Responsible Party:** [Who monitors — you, the client, or both?]
-  Example: "Freelancer monitors for the first 3 months, then hands off to the client's
+  Example: "Data scientist monitors for the first 3 months, then hands off to the client's
   data team with documentation."
 ```
 
@@ -177,7 +177,7 @@ Example:
   they prioritize outreach. They request adding a 'churn reason' column to the output."
 ```
 
-> 💡 **Freelancer's tip:** This section is your **portfolio evidence**. A clear *"The model saved the client ~$47.5k/month"* is worth more than any technical description. Document it well — with the client's permission, this becomes a case study.
+> 💡 **Practical tip:** This section is your **evidence of impact**. A clear *"The model saved the client ~$47.5k/month"* is worth more than any technical description. Document it well, so that others can see what the project achieved.
 
 ---
 

@@ -11,7 +11,7 @@ This is the stage where you translate the business problem from [Stage 1](./01_b
 
 Everything here is still a **plan** — no data has been touched yet. But the decisions you make now shape the entire project: what data you need ([Stage 3](./03_data_requirements.md)), how you prepare it ([Stage 6](./06_data_preparation.md)), and how you evaluate the result ([Stage 8](./08_evaluation.md)).
 
-> 💡 **Freelancer's note:** This stage is where you demonstrate technical credibility to the client. You're saying: *"Here's your problem in business terms. Here's how it maps to a known class of analytical problems. Here are the algorithms I'll try, and here's how I'll measure success."*
+> 💡 **Practical note:** This stage is where you demonstrate technical credibility to the client. You're saying: *"Here's your problem in business terms. Here's how it maps to a known class of analytical problems. Here are the algorithms I'll try, and here's how I'll measure success."*
 
 ---
 

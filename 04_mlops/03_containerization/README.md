@@ -6,7 +6,7 @@ You now have a working FastAPI application that loads a trained Pipeline and ser
 
 The answer is **Docker**, a tool that packages your application, its dependencies, and its runtime environment into a single, portable unit called a **container**. A container is like a lightweight virtual machine: it runs the same way on your laptop, your client's server, or a cloud platform.
 
-## Why Containerization Matters for Freelancers
+## Why Containerization Matters in Practice
 
 | **Problem Without Docker** | **Solution With Docker** |
 | :--- | :--- |

@@ -31,7 +31,7 @@ The output of this stage is a **split, cleaned, and feature-engineered dataset**
 
 > 💡 **Why this separation?** Different candidate models have different preprocessing requirements. Tree-based models (Random Forest, XGBoost) don't need scaling but work well with ordinal encoding. Linear models (Logistic Regression, Ridge) need scaling and one-hot encoding. By deferring these steps to Stage 7, each model gets a tailored Pipeline — and there's zero risk of data leakage from fitting statistics on the test set.
 
-> 💡 **Freelancer's note:** Rollins is right — data preparation is usually the most time-consuming stage. In a typical freelance project, it takes 60–80% of the total effort. Don't rush it. The quality of your preparation directly determines the quality of your models.
+> 💡 **Practical note:** Rollins is right — data preparation is usually the most time-consuming stage. In a typical project, it takes 60–80% of the total effort. Don't rush it. The quality of your preparation directly determines the quality of your models.
 
 ---
 

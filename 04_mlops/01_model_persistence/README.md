@@ -39,7 +39,7 @@ When choosing how to persist a model, there are several important factors to con
 | **Pickle** | `pickle` (built-in) | General Python objects | ❌ |
 | **ONNX** | `onnx`, `skl2onnx` | Portable, cross-platform deployment | ✅ |
 
-For most freelance data science work, **joblib** will be your go-to tool. ONNX becomes relevant when a client's production stack is not Python-based.
+For most data science work, **joblib** will be your go-to tool. ONNX becomes relevant when a client's production stack is not Python-based.
 
 ## What You'll Learn
 1. **[Pickle and Joblib](./01_pickle_and_joblib.ipynb):** The standard Python tools for saving and loading models. You'll learn the difference between them, when to use which, and how to persist entire Pipelines, not just bare models.

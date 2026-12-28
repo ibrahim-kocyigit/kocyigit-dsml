@@ -16,14 +16,14 @@ This stage follows an **ELT (Extract, Load, Transform)** process — the natural
 
 ### Why ELT (not ETL)?
 
-For a freelancer working in Pandas, **ELT is the better pattern**:
+For a data scientist working in Pandas, **ELT is the better pattern**:
 
 | | ETL (Extract → Transform → Load) | ELT (Extract → Load → Transform) |
 | :--- | :--- | :--- |
 | **Raw data preserved?** | Only if you add an extra step | **Yes — always.** Raw is saved first. |
 | **Can I re-transform?** | Need to re-extract from source | **Yes — raw copy is always there.** |
 | **Where does transformation happen?** | In a separate pipeline before loading | **In your analysis environment (Pandas, notebook)** |
-| **Best for** | Data engineering pipelines, warehouses | **Data science projects, freelance work** |
+| **Best for** | Data engineering pipelines, warehouses | **Data science projects, small teams** |
 
 The key advantage: if your cleaning logic was wrong, or if the client changes requirements, you don't need to go back to the source. You just re-transform from `/data/raw/`.
 
@@ -224,7 +224,7 @@ Compare what you collected against the [Data Requirements from Stage 3](./03_dat
 * **Decision:** [Proceed with gaps / Request additional data / Revise Stage 3 requirements]
 ```
 
-> 💡 **Freelancer's note:** Gaps are normal. The client said they had 24 months of data but only 18 months exist. A field you expected isn't tracked. Document it, decide whether it's a blocker, and communicate the impact to the client: *"Without field X, we can't build feature Y, which may reduce model performance by approximately Z."*
+> 💡 **Practical note:** Gaps are normal. The client said they had 24 months of data but only 18 months exist. A field you expected isn't tracked. Document it, decide whether it's a blocker, and communicate the impact to the client: *"Without field X, we can't build feature Y, which may reduce model performance by approximately Z."*
 
 ---
 
